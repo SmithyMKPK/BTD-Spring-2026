@@ -29,4 +29,4 @@ jobs:
           itch_user: sumisuey
           itch_game: btd-spring-game
           version: ${{ github.ref_name }}
-          files: "${{ steps.export.outputs.archive_directory }}/test-web.zip"
+          files: "${{ steps.export.outputs.archive_directory }}/final-web.zip"
